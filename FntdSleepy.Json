@@ -6119,6 +6119,47 @@
         ]
     },
 
+"Turkey Consequences": {
+        "Type": "AOE + Passive",
+        "Image": "rbxassetid://85519758757325",
+        "Rarity": "Apex",
+        "PlacePrice": 17777,
+        "Offset": 0.5,
+        "Max": 1,
+        "Passive": {"Name": "Turkey Rain", "Description": "Every 150 seconds turkeys start falling from the sky for 10 seconds doing 2x damage on the enemies"},
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 25,
+                "Damage": 5550,
+                "Cooldown": 0.25
+            },
+            {
+                "Price": 47777,
+                "Range": 28,
+                "Damage": 7850,
+                "Cooldown": 0.25
+            },
+            {
+                "Price": 57777,
+                "Range": 32,
+                "Damage": 9250,
+                "Cooldown": 0.25
+            },
+            {
+                "Price": 77777,
+                "Range": 35,
+                "Damage": 13250,
+                "Cooldown": 0.25
+            }
+        ]
+    },
+
 "Vintage OMC": {
         "Type": "AOE",
         "Image": "rbxassetid://120245473116993",
