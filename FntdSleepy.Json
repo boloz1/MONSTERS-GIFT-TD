@@ -11143,6 +11143,66 @@
             }
         ]
     },
+    "Apollo's Eclipse": {
+        "Type": "Nuke + Stun",
+        "Image": "rbxassetid://133078602591721",
+        "Rarity": "Radiant",
+        "PlacePrice": 120000,
+        "Offset": 0,
+        "Max": 1,
+        "Passive": {"Name": "Total Eclipse", "Description": "Does 15% wither on enemies. Every 10 attacks does an AOE burst doing +200% damage and does 0.2% of total boss HP as damage. On hit applies 20% anti regeneration wither."},
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 35,
+                "Damage": 120000,
+                "Cooldown": 7,
+                "Burn": 9000,
+                "BurnTime": 1,
+                "Wither": 1.25,
+                "ShinyWither": 1.25,
+                "WitherTime": 3
+            },
+            {
+                "Price": 140000,
+                "Range": 37,
+                "Damage": 180000,
+                "Cooldown": 6.65,
+                "Burn": 12000,
+                "BurnTime": 1,
+                "Wither": 1.25,
+                "ShinyWither": 1.25,
+                "WitherTime": 3
+            },
+            {
+                "Price": 180000,
+                "Range": 39,
+                "Damage": 220000,
+                "Cooldown": 6.25,
+                "Burn": 15000,
+                "BurnTime": 1,
+                "Wither": 1.25,
+                "ShinyWither": 1.25,
+                "WitherTime": 3
+            },
+            {
+                "Price": 240000,
+                "Range": 45,
+                "Damage": 340000,
+                "Cooldown": 7,
+                "Burn": 18000,
+                "BurnTime": 1,
+                "Wither": 1.25,
+                "ShinyWither": 1.25,
+                "WitherTime": 3
+            }
+        ]
+    },
     "Old Apollo's Moon": {
         "Type": "Old Memories",
         "Image": "rbxassetid://74581680391825",
