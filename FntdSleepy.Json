@@ -11975,7 +11975,7 @@
         "PlacePrice": 45000,
         "Offset": 0.45,
         "Max": 1,
-        "Passive": {"Name": "War's Engine", "Description": "OMAF locks into a single enemy gaining +10% damage per second, it's lost after the enemy that OMAF is locked into dies, and  for every boss killed OMAF gets x0.15 damage multiplier. which increases by 0.15 each boss kill. (Example: 2 boss kills = x0.30)"},
+        "Passive": {"Name": "War's Engine", "Description": "OMAF locks into a single enemy gaining +10% damage per second, it's lost after the enemy that OMAF is locked into dies, and  for every boss killed OMAF gets x0.15 damage multiplier. which increases by 0.15 each boss kill."},
         "hitboxOffset": {
             "X": 0,
             "Y": 0,
