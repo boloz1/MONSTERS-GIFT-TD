@@ -11968,6 +11968,45 @@
             }
         ]
     },
+    "Blackbeard Foxy": {
+        "Type": "Splash",
+        "Image": "rbxassetid://82697741399181",
+        "Rarity": "Nightmare",
+        "PlacePrice": 750,
+        "Offset": 0.45,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 19,
+                "Damage": 5000,
+                "Cooldown": 1.6
+            },
+            {
+                "Price": 725,
+                "Range": 21,
+                "Damage": 7500,
+                "Cooldown": 1.4
+            },
+            {
+                "Price": 1000,
+                "Range": 21,
+                "Damage": 10200,
+                "Cooldown": 1.4
+            },
+            {
+                "Price": 1220,
+                "Range": 22,
+                "Damage": 13600,
+                "Cooldown": 1.2
+            }
+        ]
+    },
     "Planet Buster Scott": {
         "Type": "Nuke Stun + Passive",
         "Image": "rbxassetid://89049349505606",
