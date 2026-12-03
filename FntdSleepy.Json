@@ -11998,13 +11998,13 @@
                 "Price": 70000,
                 "Range": 35,
                 "Damage": 4000,
-                "Cooldown": 0.1,
+                "Cooldown": 0.1
             },
             {
                 "Price": 85000,
                 "Range": 55,
                 "Damage": 5000,
-                "Cooldown": 0.1,
+                "Cooldown": 0.1
             }
         ]
     },
