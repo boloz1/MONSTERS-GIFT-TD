@@ -2892,6 +2892,58 @@
             }
         ]
     },
+    "Bingle": {
+        "Type": "Bingle",
+        "Image": "rbxassetid://136904295038529",
+        "Rarity": "Abyssal",
+        "PlacePrice": 111,
+        "Offset": 1.25,
+        "Max": 1,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 25,
+                "Damage": 5000,
+                "Cooldown": 1
+            },
+
+            {
+                "Price": 10000,
+                "Range": 28,
+                "Damage": 10000,
+                "Cooldown": 0.5
+            },
+            {
+                "Price": 25000,
+                "Range": 31,
+                "Damage": 12500,
+                "Cooldown": 0.25
+            },
+            {
+                "Price": 50000,
+                "Range": 34,
+                "Damage": 10000,
+                "Cooldown": 0.1
+            },
+            {
+                "Price": 75000,
+                "Range": 37,
+                "Damage": 5000,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 100000,
+                "Range": 45,
+                "Damage": 7500,
+                "Cooldown": 0.01
+            }
+        ]
+    },
     "Party Scott": {
         "Type": "Splash",
         "Image": "rbxassetid://125960900780727",
