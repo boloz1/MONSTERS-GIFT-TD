@@ -71,6 +71,12 @@
                 "Range": 20,
                 "Damage": 575,
                 "Cooldown": 0.3
+            },
+            {
+                "Price": 10000,
+                "Range": 25,
+                "Damage": 1000,
+                "Cooldown": 0.25
             }
         ]
     },
