@@ -35,6 +35,42 @@
                 "Range": 15,
                 "Damage": 60,
                 "Cooldown": 0.75
+            },
+            {
+                "Price": 1500,
+                "Range": 15,
+                "Damage": 100,
+                "Cooldown": 0.75
+            },
+            {
+                "Price": 1750,
+                "Range": 16,
+                "Damage": 125,
+                "Cooldown": 0.5
+            },
+            {
+                "Price": 2250,
+                "Range": 16,
+                "Damage": 150,
+                "Cooldown": 0.6
+            },
+            {
+                "Price": 2500,
+                "Range": 17,
+                "Damage": 200,
+                "Cooldown": 0.5
+            },
+            {
+                "Price": 3000,
+                "Range": 17,
+                "Damage": 225,
+                "Cooldown": 0.55
+            },
+            {
+                "Price": 5000,
+                "Range": 20,
+                "Damage": 575,
+                "Cooldown": 0.3
             }
         ]
     },
